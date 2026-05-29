@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey, I'm Tanishka 👋
 
-<!--
-**akatan0211/akatan0211** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 CSE undergrad @ NIT Bhopal passionate about **Data Science, AI ML , full-stack dev, and trying to build things that make a difference**
+🧠 Currently diving deep into deep learning, AI and backend systems.
+🔭 Always into exploring, learning and experimenting new tech stack
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 🌟 About Me
+
+- 🤖 Obsessed with AI ML
+- ⚡ Interested in DSA and building fun Web Applications
+- 🃏 I love to hustle, challenge myself, and make things better
+
+---
+
+# 🔗 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sree%20Tanishka%20Nadella-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sree-tanishka-nadella)
+[![Email](https://img.shields.io/badge/Email-tanishkanadella@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:tanishkanadella@gmail.com)
